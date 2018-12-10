@@ -1,8 +1,8 @@
 # MVP
 
-As a user, 
-so that I can start playing a game,
-I want to decide how many cards I have in my hand
+> As a user, 
+> so that I can start playing a game,
+> I want to decide how many cards I have in my hand
 
 As a user,
 so that I know the play I want to make,
