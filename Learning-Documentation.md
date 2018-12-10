@@ -1,0 +1,9 @@
+- how do we set up continuous integration and deployment? deployment pipeline - indiv
+- how do we set up linting - indiv
+- how do we feature and unit test? - indiv
+- what is the structure of a Swift app? - have a look at someone's swift app - group
+- how do you put together front end in Swift? - group
+- how to work in XCode - group
+- basic Swift syntax - group
+- OOP in Swift - group
+- how do you build a multiplayer ios app - group
