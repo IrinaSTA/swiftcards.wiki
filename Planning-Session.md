@@ -3,6 +3,7 @@
 
 Tentative model decisions:
 
+- Game?, instance properties: number of players, methods: deal cards
 - Deck class?, instance properties: cards, array of Card objects
 - Card class, instance properties: value
 - Hand class, instance properties: cards, array of Card objects
