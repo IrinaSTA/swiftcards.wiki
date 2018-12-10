@@ -36,4 +36,8 @@
 
 ### Actions
 
-
+* The flow of an iOS app is determined by **events**: system events and user actions. This is known as **event-driven programming**.
+  * It's therefore important to identify exactly which actions a user can perform and what happens in response to them.
+* An **action method** is a piece of code that gets run when a given event occurs in the app: e.g. update the UI, manipulate some data
+* To create an action, CTRL-drag a storyboard object into the viewcontroller (just like you would for an outlet), and in the resulting pop up you can name the function and specify what types of objects can connect to the action.
+* Typically we'll be using the **target-action** design pattern: interacting with one object (e.g. a button) causes it to send a message (e.g. what action to call) to a target object (e.g. the viewcontroller).
