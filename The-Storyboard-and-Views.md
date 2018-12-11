@@ -42,16 +42,6 @@
 * To create an action, CTRL-drag a storyboard object into the viewcontroller (just like you would for an outlet), and in the resulting pop up you can name the function and specify what types of objects can connect to the action.
 * Typically we'll be using the **target-action** design pattern: interacting with one object (e.g. a button) causes it to send a message (e.g. what action to call) to a target object (e.g. the viewcontroller).
 
-## Styling a storyboard Scene
-* Use auto layout to describe rules which will mean that you can move objects as one unit to keep things aligned correctly
-* You can centre something within a region
-* iPhone X and above the safe region needs to be considered
-* The list of views in your controller dictates how they show on the page, the topmost is at the back and the bottom is at the front
-* You can then create rules that will carry over different device types 
-* You can add constraints of height and width as well as pixels as buffers between objects
-* If you want something to resize for screen size then use the buffer limits
-* Vary for traits allows you to vary display for a single category of device
-
 ## Accepting User Input
 * When working with user input you need a **delegate**
 * A delegate is an object that works on behalf of or in conjunction with another object
