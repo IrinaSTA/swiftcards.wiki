@@ -1,0 +1,2 @@
+* Can set Intrinsic Size to Placeholder, so the image view will take up a fixed amount of size while you're designing the UI: at runtime, the real image will have its own size.
+* To add an image to your project, view the asset catalog in `Assets.xcassets` and add a New Image Set from there. Go for 2x resolution.
