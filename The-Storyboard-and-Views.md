@@ -42,7 +42,3 @@
 * To create an action, CTRL-drag a storyboard object into the viewcontroller (just like you would for an outlet), and in the resulting pop up you can name the function and specify what types of objects can connect to the action.
 * Typically we'll be using the **target-action** design pattern: interacting with one object (e.g. a button) causes it to send a message (e.g. what action to call) to a target object (e.g. the viewcontroller).
 
-## Accepting User Input
-* When working with user input you need a **delegate**
-* A delegate is an object that works on behalf of or in conjunction with another object
-* In this case the delegate is the text field and that communicates with the text the user is typing
