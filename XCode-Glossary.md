@@ -11,6 +11,6 @@
 - can make different targets for different builds of the same project: e.g. a normal build, and one with extra testing features
 - can pick and choose which classes/resources are added to which target
 
-## Scheme
+##  Scheme
 - defines what happens when you press 'Build', 'Test', 'Profile', etc.
 - usually each target has one or more schemes
