@@ -3,6 +3,10 @@
 * The Identity Inspector in Xcode allows you to edit properties such as the class that an object belongs to 
 * Communication between the model and the view is made by defining connections (outlets and actions) between the storyboard and controller
 
+### View controllers for multiple scenes
+* If you have multiple scenes it is a good idea to have multiple view controllers. You can create new by creating a new cocoa touch file. 
+* Ensure that your scene is linked to the new view controller class or you won't be able to create outlets or actions!
+
 ### Outlets
 * Outlets are references to UI elements. If you want to take a users input from a text field you will need to create an outlet for it first so that it can be used
 * These are created by ctrl-dragging from the piece of the UI to the controller
@@ -35,7 +39,7 @@
 ### What is UIGestureRecogniser?
 Provide a default implementation for common gestures (taps, pinches, swipes etc). When you create a gesture recogniser you specify a callback function that sends you updates about the gesture (when it starts, ends or changes). You then need to add the gesture recogniser to the view (only one) so that when a user interaction occurs it can check for a function to handle it.
 
-There is a special view objects that will handle swipes (called pan gesture recognizer) and needs to be layered over your UIImage.
+There is a special view object that handles swipes (called pan gesture recognizer) and needs to be layered over your UIImage.
 
 For tapping an image you would use the tap gesture recogniser object. 
 
