@@ -20,6 +20,11 @@
 * Text field inputs are seen as a string so we will need to convert to an integer before we can actually use it for anything
 * You would need to put the method to handle the input in the controller
 
+### Adding functionality to the return key
+* Ensure that you view controller inheritts from UITextFieldDelegate
+* Use text field should return method and return true. This is not going to change the actual behaviour by itself, just some of the logic behind the decision
+* You then need to tell the text field that we are finished with it when the return key is tapped. To do this you will need to use the resign first responder method of the field
+
 ## Delegates
 * When working with user input you need a **delegate**
 * A delegate is an object that works on behalf of or in conjunction with another object
