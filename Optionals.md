@@ -25,7 +25,7 @@ if let starPath = imagePaths["star"] {
 }
 ```
 
-### Optional chaining
+### Optional chaining
 
 ```
 if imagePaths["star"]?.hasSuffix(".png") == true {
@@ -47,7 +47,7 @@ print(heartPath)
 
 * Can chain the ?? operators together with further optionals as long as there is some non-optional default on the right.
 
-### Unconditional Unwrapping
+### Unconditional Unwrapping
 
 * If you're certain that the optional contains a value, you can add ! on the end to force unwrap. This will trigger a runtime error if the optional is nil.
 
