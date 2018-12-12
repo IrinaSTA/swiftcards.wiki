@@ -29,3 +29,18 @@
 * When working with user input you need a **delegate**
 * A delegate is an object that works on behalf of or in conjunction with another object
 * In this case the delegate is the text field and that communicates with the text the user is typing
+
+## Creating a clickable image
+
+### What is UIGestureRecogniser?
+Provide a default implementation for common gestures (taps, pinches, swipes etc). When you create a gesture recogniser you specify a callback function that sends you updates about the gesture (when it starts, ends or changes). You then need to add the gesture recogniser to the view (only one) so that when a user interaction occurs it can check for a function to handle it.
+
+There is a special view objects that will handle swipes (called pan gesture recognizer) and needs to be layered over your UIImage.
+
+For tapping an image you would use the tap gesture recogniser object. 
+
+### Using tapGesture
+* First you need to drag a UITapGestureRecognizer onto your UIImageView in Storyboard.
+* Then you create the IBAction you want to run in your code with @IBAction func imageClicked(_ sender: Any) {} 
+* Next you need to connect the UITapGestureRecognizer to the IBAction in your class by selecting the gesture recognizer in the Document Outline, then switching to the Connection Inspector Tab and dragging the Sent Actions -> Selector to your UIViewController where you then select the appropriate action you created previously.
+* Finally you have to set the checkbox User Interaction Enabled on the image view.
