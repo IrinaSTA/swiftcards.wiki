@@ -1,12 +1,14 @@
+#13-12-2018 Standup and Planning Session
+- A two day and a three day sprint forthcoming
+- The two day sprint:
+  - Shuffle game on initialization
+  - Play into play area: set up playarea, be able to drag cards into it
+  - Formatting the hand so it's easier to pick specific cards to play
+  - Start on multipeer
+  - Reset button
+  - Write feature tests for current UI - check for n cards on page
+- The three day sprint:
 
-
-
-
-
-
-
-
-#13-12-2018 Morning Retro
 #13-12-2018 Morning Retro
 
 What went well:
