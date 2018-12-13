@@ -5,7 +5,7 @@
 ### Peer to Peer
 
 * Connection between multiple devices, called 'peers'
-* One device acts as a server, others are clients that connect to it.
+* A device can act as a server, a client, or both at the same time. The server serves a **service**. Say that three times fast.
 
 ### The Multipeer Connectivity Framework
 
@@ -36,9 +36,20 @@ I. MCSessionDelegate.session(_:didReceive:data:peerID)
 
 J. MCSession.disconnect()
 
-### Objects
+### Key classes
 
-* 
+* `MCSession` - manages communications between peers. Can send messages, files etc. via a session. The session's _delegate_ will be notified when a peer receives the message.
+  * These CAN be used for more than two devices, but some people recommend that it's stabler to create one for each peer.
+
+* `MCPeerID` - unique string identifier for individual peer devices. NB: two PeerIDs with the same string are NOT identical: you need to pass the object reference around.
+  * Can be useful to cache this in someway, e.g. using `NSKeyedArchiver` to store it in user defaults.
+
+* `MCNearbyServiceAdvertiser` - allows you to broadcast your service name to nearby devices, so they can connect to you.
+
+* `MCNearbyServiceBrowser` - lets you search for other devices that are advertising.
+  * The advertiser and browser will need a string to identify your app (a 'service type'), e.g. "SwiftCards"
+
+* `MCBrowserViewControler` - provides basic UI for browsing nearby device services, but this is optional.
 
 
 
