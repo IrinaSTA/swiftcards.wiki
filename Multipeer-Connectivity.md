@@ -51,6 +51,22 @@ J. MCSession.disconnect()
 
 * `MCBrowserViewControler` - provides basic UI for browsing nearby device services, but this is optional.
 
+### Phases
+
+#### Discovery Phase
+
+* App uses an MCNearbyServiceBrowser object to browse for nearby peers.
+* App also uses an MCNearbyServiceAdvertiser to tell nearby peers that it's available to be invited to a session.
+* After the user chooses which peers to add, the app invites those peers to join the session, and they can accept or reject.
+* If they accept, the browser establishes a connection with advertiser.
+
+#### Session Phase
+
+* App can directly communicate with one or more peers within the session.
+* The framework notifies the app when peers join/leave via **delegate** callbacks.
+* If the app moves into the background, open sessions will be disconnected!
+
+
 ## Sending Messages
 
 * Three ways to send messages:
