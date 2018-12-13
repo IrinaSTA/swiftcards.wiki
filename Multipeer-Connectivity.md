@@ -51,7 +51,12 @@ J. MCSession.disconnect()
 
 * `MCBrowserViewControler` - provides basic UI for browsing nearby device services, but this is optional.
 
+## Sending Messages
 
+* Three ways to send messages:
+  * Block of bytes (a data object) - the simplest.
+  * A file
+  * Open a stream to another device
 
 
 
