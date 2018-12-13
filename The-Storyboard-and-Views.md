@@ -33,6 +33,7 @@
 * An **outlet** is a way to reference objects in our interface from source code files. It is a property of a viewcontroller class.
   * We only need to add outlets for objects if we plan to access or modify them in our code.
 * To make an outlet to a UI element in a viewcontroller, hold CTRL and literally drag the element from the scene into your viewcontroller code at the point where you want the variable to be defined; then give it a name in the resulting pop-up.
+* Can make an **outlet collection** from an element instead of a plain outlet. This will make an array of items of that element's class. You can then CTRL+drag each element you want into that same outlet collection to add them to the array.
 
 ### Actions
 
