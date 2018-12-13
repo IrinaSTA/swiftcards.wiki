@@ -1,0 +1,1 @@
+* Can create a 'Cocoa Touch Class' to be a subclass of e.g. an imageView. Can give it specific properties and functions, and then use it in your storyboard/view controllers.
