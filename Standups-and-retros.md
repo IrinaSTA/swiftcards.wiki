@@ -1,3 +1,33 @@
+
+
+
+
+
+
+
+
+#13-12-2018 Morning Retro
+#13-12-2018 Morning Retro
+
+What went well:
+- have MVP, though it had been redefined on Tuesday
+
+What went badly:
+- got stuck on collection view and Travis
+- weren't able to test UI
+- merge conflicts were difficult
+
+Resolutions:
+- Get the other team to help after an hour of being blocked
+- Able to feature test **number** of cards on page; therefore we can test that:
+  - have right number of cards in hand initially
+  - can add to hand
+  - can play from hand
+- Do not branch from branch, unless it's master
+- Sometimes may have to put in code manually instead of merging conflicts between two branches
+
+
+
 #12-12-2018 Standup
 
 Today:
