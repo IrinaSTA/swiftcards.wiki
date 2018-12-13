@@ -1,8 +1,8 @@
 Basic components of code you will need:
 
-1. `import MultipeerConnectivity' 
+1. import MultipeerConnectivity into whatever file you are creating - this gives access to the MP framework built in classes of MCSession, MCNearbyServiceAdvertiser, MCAdvertiserAssistant, MCNearbyServiceBrowser, MCBrowserViewController and MCPeerID
 2. define peer ID, session and advertiser assistant
-3. add encryption
+3. add encryption (?)
 4. tell iOS that your ViewController conforms to the MCSessionDelegate and MCBrowserViewControllerDelegate
 5. Conforming ViewController to those delegates, requires these functions: session didReceive, didStartReceivingResourcesWithName, didFinishReceivingResourceWithName, and browserViewControllerDidFinish and browserViewControllerWasCancelled
 6. Function for what to do when session is connected, connecting or is not connected
@@ -24,7 +24,7 @@ A simpler example: https://www.hackingwithswift.com/example-code/system/how-to-c
 
 The singleton pattern has this implementation:
 
-**The Housekeeping**
+**The Housekeeping items**
 
 1. Singleton pattern Class MPCManager that:
 * sets up both a MCNearbyServiceAdvertiser and MCNearbyServiceBrowser (so any device can add as a host or client)
@@ -34,7 +34,7 @@ The singleton pattern has this implementation:
 * for each device, can store peerID in UserDefaults using NSKeyedArchiver and retrieve it using NSKeyedUnarchiver (says "This is important, and failure to cache it in some way can cause obscure bugs farther down the line.")
 * sets advertiser and browser delegates to self (?)
 
-2. Device class, which keeps track of waht devices have been discovered and what their state is:
+2. Device class, which keeps track of what devices have been discovered and what their state is:
 * each device has peerID, session, name and state (which is the session state, and initialised to notConnected)
 * has a function invite, which calls browser.invitePeer (where does browser come from? where does invitePeer function come from?)
 
@@ -52,4 +52,15 @@ The singleton pattern has this implementation:
 
 7. Add handlers to handle responses to invitations. This is done via extension to Device and has five functions didChange state, didReceive data, didReceive stream, didStartReceivingResourceWithName, and didFinishReceivingResourceWithName).
 
-8. The important one is session(_:peer:didChangeState:) - it's used whenever a device transitions to a new state (notConnected, connecting, and connected) - we can 
+8. The important one is session(_:peer:didChangeState:) - it's used whenever a device transitions to a new state (notConnected, connecting, and connected) - we can use this so we can built a list of connected devices
+
+9. Create 'struct Message: Codable' that keeps the message that is sent between devices. (MPS offers three options for sending messages. You can send: - a block of bytes (a data object), - a file, - can open a stream to the other device.  We will be using the first.
+
+10. Add extension to device, that has a send function that send a message
+
+11. Modify Device.session(_:didReceive:fromPeer)' code to receive the message
+
+12. MPC doesn't function in the background, so in our MPCSession's `start()` method, we'll want to observe this notification and add code to handle it and shut down all our sessions.
+
+
+13. 
