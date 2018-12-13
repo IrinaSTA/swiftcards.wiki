@@ -36,15 +36,19 @@ I. MCSessionDelegate.session(_:didReceive:data:peerID)
 
 J. MCSession.disconnect()
 
-## Ways to implement it
+### Objects
 
 * 
+
+
+
 
 
 
 Further reading:
 
 https://developer.apple.com/documentation/multipeerconnectivity
+https://www.toptal.com/ios/collusion-ios-multipeerconnectivity
 https://www.ralfebert.de/ios/tutorials/multipeer-connectivity/
 https://www.raywenderlich.com/2900-how-to-make-a-simple-playing-card-game-with-multiplayer-and-bluetooth-part-1
 https://www.youtube.com/watch?v=JwqsbsyN3LA
