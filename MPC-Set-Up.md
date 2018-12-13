@@ -24,4 +24,32 @@ A simpler example: https://www.hackingwithswift.com/example-code/system/how-to-c
 
 The singleton pattern has this implementation:
 
-- 
+**The Housekeeping**
+
+1. Singleton pattern Class MPCManager that:
+* sets up both a MCNearbyServiceAdvertiser and MCNearbyServiceBrowser (so any device can add as a host or client)
+* sets up localPeerID and serviceType
+* keeps a list of devices
+* stores MCPeerID of each device in UserDefaults
+* for each device, can store peerID in UserDefaults using NSKeyedArchiver and retrieve it using NSKeyedUnarchiver (says "This is important, and failure to cache it in some way can cause obscure bugs farther down the line.")
+* sets advertiser and browser delegates to self (?)
+
+2. Device class, which keeps track of waht devices have been discovered and what their state is:
+* each device has peerID, session, name and state (which is the session state, and initialised to notConnected)
+* has a function invite, which calls browser.invitePeer (where does browser come from? where does invitePeer function come from?)
+
+3. Adds a method to MPCManager that creates devices as they are discovered and tracks them in the devices array. The method takes MCPeerID, looks for an existing device with that ID, and returns it if found or creates a new one and adds to the device array
+
+4. A method in MPCSession class that handles incoming delegate calls from advertisers - it connects those devices
+
+5. A method in Device class that creates the MCSession
+
+5. A method that triggers an invitation when the browser discovers an advertiser. This is done via extension to MPCManager (what is an extension in Swift?) (FYI you can set this up to filter for only certain devices based on what info they sent about themselves).
+
+**Steps to connect devices**
+
+6. To start the browser and the advertiser, in the App delegate's didFinishLaunching method or somewhere else that's appropriate (for us would there be a ViewController that handles a "Invite Other Players" screen and another one that handles "Join a Game" screen?) add a start() method that starts both
+
+7. Add handlers to handle responses to invitations. This is done via extension to Device and has five functions didChange state, didReceive data, didReceive stream, didStartReceivingResourceWithName, and didFinishReceivingResourceWithName).
+
+8. The important one is session(_:peer:didChangeState:) - it's used whenever a device transitions to a new state (notConnected, connecting, and connected) - we can 
