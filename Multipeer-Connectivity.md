@@ -17,14 +17,23 @@
 ![multipeer connectivity diagram](https://uploads.toptal.io/blog/image/127382/toptal-blog-image-1539719627966-dfbe01b70af30d55bcfbccae89a1dfa2.png)
 
 A. MCNearbyServiceAdvertiser.startAdvertisingForPeers()
+
 B. MCNearbyServiceBrowser.startBrowsingForPeers()
+
 C. MCNearbyServiceBrowserDelegate.browser(:foundPeer:withDiscoveryInfo:)
+
 D. MCNearbyServiceBrowser.invitePeer(...)
+
 E. MCNearbyServiceAdvertiserDelegate.didReceiveInvitationFromPeer(...)
+
 F. Call the invitationHandler in didReceiveInvitation
+
 G. Create the MCSession
+
 H. MCSession.send(...)
+
 I. MCSessionDelegate.session(_:didReceive:data:peerID)
+
 J. MCSession.disconnect()
 
 ## Ways to implement it
