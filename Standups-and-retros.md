@@ -1,4 +1,4 @@
-###14-12-2018 Standup
+### 14-12-2018 Standup
 
 - Chris and Irina: Yesterday we've been able to connect two devices. The next step is figuring out what data to send back and force, and how.
 - Imogen and Caitlin: tap feature to play, dragability next (without a 'play' stack)
@@ -6,7 +6,7 @@
 - Hand model is 30% coverage - will need to look at it next week
 - It's the drag that updates the game
 
-###13-12-2018 Standup and Planning Session
+### 13-12-2018 Standup and Planning Session
 - A two day and a three day sprint forthcoming
 - The two day sprint:
   - Shuffle game on initialization
@@ -17,7 +17,7 @@
   - Write feature tests for current UI - check for n cards on page
 - The three day sprint:
 
-###13-12-2018 Morning Retro
+### 13-12-2018 Morning Retro
 
 What went well:
 - have MVP, though it had been redefined on Tuesday
@@ -38,7 +38,7 @@ Resolutions:
 
 
 
-###12-12-2018 Standup
+### 12-12-2018 Standup
 
 Today:
 - Caitlin wants to work on the model, Imogen wants to work on front end
@@ -65,7 +65,7 @@ Yesterday we accomplished:
 Today:
 - Linking Model + Controller for first user story
 
-###11-12-2018 Standup
+### 11-12-2018 Standup
 
 Goals for today:
 - Model (done 11/12)
