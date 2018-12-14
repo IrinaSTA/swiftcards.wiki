@@ -1,3 +1,11 @@
+#14-12-2018 Standup
+
+- Chris and Irina: Yesterday we've been able to connect two devices. The next step is figuring out what data to send back and force, and how.
+- Imogen and Caitlin: tap feature to play, dragability next (without a 'play' stack)
+- Will Test next week
+- Hand model is 30% coverage - will need to look at it next week
+- It's the drag that updates the game
+
 #13-12-2018 Standup and Planning Session
 - A two day and a three day sprint forthcoming
 - The two day sprint:
