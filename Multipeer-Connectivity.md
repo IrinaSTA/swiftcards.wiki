@@ -61,7 +61,8 @@ J. MCSession.disconnect()
 * **Browse**: one app uses a browser object to browse for nearby peers that want to join a session.
 * **Advertise**: another app uses an advertiser to tell nearby peers that it's available to be invited to a session (of a specific type (NB I think the advertiser is the one looking to _join_ a service, which is bad naming really)
 * **Invite**: After the user chooses which peers to add, the browser **invites** those peers to join the session, and they can accept or reject.
-* **Connect**: If they accept, the browser establishes a connection with advertiser.
+* **Connect**: If they accept, the browser establishes a connection with the advertiser, and hooks up the advertiser's peer to a session.
+  * The browser's session object knows who the browser wants to connect to, by making a record of their peer ID.
 
 #### Session Phase
 
@@ -70,14 +71,35 @@ J. MCSession.disconnect()
 * If the app moves into the background, open sessions will be disconnected!
 
 
-## Sending Messages
+## Messages
 
 * Three ways to send messages:
   * Block of bytes (a data object) - the simplest.
   * A file
-  * Open a stream to another device
+  * Open a stream to another device (could be worth looking into for card locations)
+* Can send messages in two different modes:
+  * Reliable: slower but guarantees will get there and in right order. Use for app-critical data.
+  * Unreliable: faster, but cant guarantee will arrive in right order or at all. Use if speed is more important than that. **Worth considering if reliable proves too slow**.
 
+### Send Data
 
+* Call MCSession.send with arguments:
+  * data: the info you want to send, formatted as an NSData object (somehow)
+  * toPeers: array of MCPeerIDs to send it to.
+  * with: mode of sending - reliable or unreliable
+  * error: error parameter. Framework will set this for you in case something goes wrong.
+
+### Receiving Data
+
+* When the message comes in, the receiver will be notified via a session **delegate** method (i.e. a method that is defined in whatever we have set the session's delegate as, e.g. the viewcontroller), with parameters that we can play with inside that method's body:
+  * session: the current session
+  * didReceiveData: NSData object, the same as that specified by the sender
+  * fromPeer: who sent it
+
+## Disconnecting
+
+* To disconnect self from a session, need only call session.disconnect - others will be notified by the didChangeState callback
+* 
 
 
 Further reading:
@@ -85,7 +107,7 @@ Further reading:
 
 
 https://www.appcoda.com/chat-app-swift-tutorial/ (great explanation of different roles at the beginning - could do worse than starting here)
+https://www.youtube.com/watch?v=eNWOkm3e8qo (official apple explanation of it - actually helps a lot. Another good place to start.)
 https://www.youtube.com/watch?v=H5c4vo6p5Fg&feature=youtu.be (nice short video with a simple implementation)
 https://www.toptal.com/ios/collusion-ios-multipeerconnectivity (clearly written, but does some unnecessary things)
-https://developer.apple.com/documentation/multipeerconnectivity (bit hard to follow)
-https://www.raywenderlich.com/2900-how-to-make-a-simple-playing-card-game-with-multiplayer-and-bluetooth-part-1 (takes a different approach using gamekit)
+https://developer.apple.com/documentation/multipeerconnectivity (official docs - bit hard to follow)
