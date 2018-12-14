@@ -49,16 +49,19 @@ J. MCSession.disconnect()
 * `MCNearbyServiceBrowser` - lets you search for other devices that are advertising.
   * The advertiser and browser will need a string to identify your app (a 'service type'), e.g. "SwiftCards"
 
-* `MCBrowserViewControler` - provides basic UI for browsing nearby device services, but this is optional.
+#### Optional - we should use these!
+
+* `MCBrowserViewControler` - like a normal browser but provides basic UI for browsing nearby device services.
+* `MCAdvertiserAssistant` - goes with the above; like a normal advertiser but provides a basic UI for accepting invitations
 
 ### Phases
 
-#### Discovery Phase
+#### Discovery Phase - Get the devices to connect
 
-* App uses an MCNearbyServiceBrowser object to browse for nearby peers.
-* App also uses an MCNearbyServiceAdvertiser to tell nearby peers that it's available to be invited to a session.
-* After the user chooses which peers to add, the app invites those peers to join the session, and they can accept or reject.
-* If they accept, the browser establishes a connection with advertiser.
+* **Browse**: one app uses a browser object to browse for nearby peers that want to join a session.
+* **Advertise**: another app uses an advertiser to tell nearby peers that it's available to be invited to a session (of a specific type (NB I think the advertiser is the one looking to _join_ a service, which is bad naming really)
+* **Invite**: After the user chooses which peers to add, the browser **invites** those peers to join the session, and they can accept or reject.
+* **Connect**: If they accept, the browser establishes a connection with advertiser.
 
 #### Session Phase
 
@@ -79,8 +82,10 @@ J. MCSession.disconnect()
 
 Further reading:
 
-https://developer.apple.com/documentation/multipeerconnectivity
-https://www.toptal.com/ios/collusion-ios-multipeerconnectivity
-https://www.ralfebert.de/ios/tutorials/multipeer-connectivity/
-https://www.raywenderlich.com/2900-how-to-make-a-simple-playing-card-game-with-multiplayer-and-bluetooth-part-1
-https://www.youtube.com/watch?v=JwqsbsyN3LA
+
+
+https://www.appcoda.com/chat-app-swift-tutorial/ (great explanation of different roles at the beginning - could do worse than starting here)
+https://www.youtube.com/watch?v=H5c4vo6p5Fg&feature=youtu.be (nice short video with a simple implementation)
+https://www.toptal.com/ios/collusion-ios-multipeerconnectivity (clearly written, but does some unnecessary things)
+https://developer.apple.com/documentation/multipeerconnectivity (bit hard to follow)
+https://www.raywenderlich.com/2900-how-to-make-a-simple-playing-card-game-with-multiplayer-and-bluetooth-part-1 (takes a different approach using gamekit)
