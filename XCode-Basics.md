@@ -7,7 +7,7 @@ The following areas are very useful:
 * Utility area. Provides information about selected items and access to ready-made resources. The Utility area is divided into two parts. The top is the inspector pane, where you view and edit information about items selected in the navigator or edit areas. The bottom is the library pane, where you access user interface elements, code snippets, and other resources.
 * Toolbar. Used to build and run your apps, view the progress of running tasks, and configure your work environment.
 
-`put an image here once the branch has been merged`
+![alt text](https://github.com/IrinaSTA/swiftcards/blob/master/Cards.xcassets/xcode.png)
 
 ## Running iOS Simulator
 To build and run your Swift app, use the iOS Simulator app that’s included in Xcode. The simulator gives you an idea of how your app would look and behave if it were running on a device.
