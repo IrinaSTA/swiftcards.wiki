@@ -18,7 +18,8 @@ The simulator can model a number of different types of hardware—All the screen
 
 1. In the Scheme pop-up menu in the Xcode toolbar, choose iPhone 7.
 
-`add an image here once the branch has been merged`
+![alt text](https://github.com/IrinaSTA/swiftcards/blob/master/Cards.xcassets/simulator.png)
+
 
 The Scheme pop-up menu lets you choose which simulator or device you’d like to run your app on. Make sure you select the iPhone 7 Simulator, not an iOS device (you would use this if you want to hook up your own iPhone).
 
