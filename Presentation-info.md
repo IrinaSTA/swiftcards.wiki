@@ -13,6 +13,7 @@ Things we found difficult:
 * making estimations for tasks
 * debugging in a new language
 * Implementing scrollability - weren't able to do this within the time frame
+* merge conflicts
 
 Technologies used:
 * Xcode
@@ -20,9 +21,4 @@ Technologies used:
 * XCT - our coverage is (x %)
 * Swiftlint - (add result)
 * Travis CI
-
-Features we'd like to add next:
-* Scrollability
-* More than 2 players
-* Compatibility for multiple devices
 
