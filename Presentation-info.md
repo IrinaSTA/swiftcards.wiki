@@ -5,6 +5,7 @@ What we wanted from this project:
 
 Things that went well:
 * we achieved everything we set out to
+* kept a useful learning board on wiki
 
 Things we found difficult:
 * TDD
