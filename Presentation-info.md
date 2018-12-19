@@ -14,6 +14,7 @@ Things we found difficult:
 * debugging in a new language
 * Implementing scrollability - weren't able to do this within the time frame
 * merge conflicts
+* deployment
 
 Technologies used:
 * Xcode
