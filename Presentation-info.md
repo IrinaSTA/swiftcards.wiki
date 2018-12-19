@@ -11,6 +11,7 @@ Things we found difficult:
 * understanding xcode's error messages at the beginning
 * making estimations for tasks
 * debugging in a new language
+* Implementing scrollability - weren't able to do this within the time frame
 
 Technologies used:
 * Xcode
@@ -19,6 +20,7 @@ Technologies used:
 * Swiftlint - (add result)
 * Travis CI
 
-
-
+Features we'd like to add next:
+* Scrollability
+* More than 2 players
 
