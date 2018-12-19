@@ -16,6 +16,7 @@ Technologies used:
 * Xcode
 * Swift
 * XCT - our coverage is (x %)
+* Swiftlint - (add result)
 * Travis CI
 
 
