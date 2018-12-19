@@ -1,3 +1,9 @@
+### 19-12-2018 Standup
+
+- Yesterday: (1) scrapped scrollability, (2) make cards flippable, (3) refactored the GVC some, (4) added switch in game set up, so game can be dealt face up or down (pr for this today), (5) homepage, (6) readme, (7) hid other player's hand, (8) got rid of the card order issue, (9) fixed new game.
+
+- Today: on Waffle
+
 ### 14-12-2018 Standup
 
 - Chris and Irina: Yesterday we've been able to connect two devices. The next step is figuring out what data to send back and force, and how.
