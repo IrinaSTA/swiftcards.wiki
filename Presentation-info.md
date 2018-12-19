@@ -23,4 +23,5 @@ Technologies used:
 Features we'd like to add next:
 * Scrollability
 * More than 2 players
+* Compatibility for multiple devices
 
